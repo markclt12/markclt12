@@ -23,7 +23,6 @@ I work on web applications from the interface through the API and the database. 
 
 - [**assetizer**](https://github.com/markclt12/assetizer) — TypeScript project for working with assets
 - [**OJT-Project**](https://github.com/markclt12/OJT-Project) — on-the-job training project (SCSS, front-end styling)
-- [**coffee-shop-recipes**](https://github.com/markclt12/coffee-shop-recipes) — a place to store, create, and explore coffee shop recipes
 
 ### GitHub
 
